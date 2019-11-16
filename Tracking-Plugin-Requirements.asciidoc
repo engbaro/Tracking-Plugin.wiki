@@ -1,2 +1,4 @@
-|Milestone Dates|
-Features Implemented	December 31, 2019
+| Milestone Dates  | Features Implemented |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
